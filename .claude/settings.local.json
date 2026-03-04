@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install next@latest react@latest react-dom@latest)",
+      "Bash(npm install -D typescript @types/node @types/react @types/react-dom tailwindcss @tailwindcss/postcss postcss eslint eslint-config-next)",
+      "Bash(npm install react-map-gl mapbox-gl recharts)",
+      "Bash(ls /Users/liamosawa/Desktop/Wailor/src/app/\\\\\\(dashboard\\\\\\)/)",
+      "Bash(npx tsc --noEmit --pretty)",
+      "Bash(ls -la \"/Users/liamosawa/Desktop/Wailor/src/app/\\(dashboard\\)/resources/\")",
+      "Bash(ls -la \"/Users/liamosawa/Desktop/Wailor/src/app/\\(dashboard\\)/resources/[resourceSlug]/\")",
+      "Bash(./node_modules/typescript/bin/tsc --noEmit)",
+      "Bash(./node_modules/typescript/bin/tsc --noEmit --skipLibCheck --typeRoots \"\")",
+      "Bash(npx next build)",
+      "Bash(npx --yes next build)",
+      "Bash(node /Users/liamosawa/Desktop/Wailor/node_modules/next/dist/bin/next build)",
+      "Bash(npm uninstall @types/mapbox__point-geometry)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
